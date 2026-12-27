@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trace-audit"
+version = "0.1.0"
+description = "Audit AI agent execution traces (JSONL from Langfuse/OpenTelemetry) for tool-call loops, unbounded context growth, runtime permission escalation and missing error handling."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "xuange-hu", email = "2149394574@qq.com" }]
+keywords = ["ai-agent", "observability", "trace", "audit", "langfuse", "opentelemetry"]
+
+[project.scripts]
+trace-audit = "trace_audit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

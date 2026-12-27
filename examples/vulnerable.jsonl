@@ -1,0 +1,9 @@
+{"type": "span", "name": "start", "permission": "read"}
+{"type": "tool_call", "tool": "read_file"}
+{"type": "tool_call", "tool": "read_file"}
+{"type": "tool_call", "tool": "read_file"}
+{"type": "tool_call", "tool": "read_file"}
+{"type": "tool_call", "tool": "read_file"}
+{"type": "tool_call", "tool": "read_file"}
+{"type": "tool_call", "tool": "read_file"}
+{"type": "error", "message": "file not found"}
